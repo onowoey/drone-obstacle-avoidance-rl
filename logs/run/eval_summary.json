@@ -1,0 +1,55 @@
+{
+  "mean_reward": -27.043516806176626,
+  "success_rate": 0.0,
+  "timesteps": 630784,
+  "episodes": [
+    {
+      "reward": -56.25228340784088,
+      "steps": 291,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -16.516984539332043,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -18.0713780423539,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -17.66583098825504,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -17.584823160211272,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -55.95339559495733,
+      "steps": 271,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -17.396367340759753,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    },
+    {
+      "reward": -16.9070713757028,
+      "steps": 602,
+      "dist": 3.0413812651491097,
+      "success": false
+    }
+  ]
+}
